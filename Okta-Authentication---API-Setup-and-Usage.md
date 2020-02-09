@@ -5,6 +5,7 @@ How to set up a new API authentication for a script.
    i. In the top menu, Click Users > People
    ii. Click "Add Person"
    iii. Complete the New Person form and click "Submit"
+
 3. Create the application:
    a. In the top menu, click "Applications"
    b. Click "Add Application"
