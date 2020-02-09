@@ -2,9 +2,9 @@ How to set up a new API authentication for a script.
 
 1. Log into the okta dashboard: https://dev-566527.okta.com/
 2. Create a user to associate with the application. Note: this step isn't really necessary, but it's nice to have a person attached to the application.
-   a. In the top menu, Click Users > People
-   b. Click "Add Person"
-   c. Complete the New Person form and click "Submit"
+   i. In the top menu, Click Users > People
+   ii. Click "Add Person"
+   iii. Complete the New Person form and click "Submit"
 3. Create the application:
    a. In the top menu, click "Applications"
    b. Click "Add Application"
